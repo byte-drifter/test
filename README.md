@@ -1,0 +1,35 @@
+# Free4Talk games
+
+Pixel games for Free4Talk rooms. Open them inside a Free4Talk room.
+
+> If your GitHub repository is not named `f4t-apps`, replace `f4t-apps` in the URLs below with your repository name.
+
+- [bau-cua](https://byte-drifter.github.io/f4t-apps/bau-cua/)
+- [bouncy-heads](https://byte-drifter.github.io/f4t-apps/bouncy-heads/)
+- [caro](https://byte-drifter.github.io/f4t-apps/caro/)
+- [chua-online](https://byte-drifter.github.io/f4t-apps/chua-online/)
+- [co-ca-ngua](https://byte-drifter.github.io/f4t-apps/co-ca-ngua/)
+- [co-tuong](https://byte-drifter.github.io/f4t-apps/co-tuong/)
+- [co-vay](https://byte-drifter.github.io/f4t-apps/co-vay/)
+- [critter-cannons](https://byte-drifter.github.io/f4t-apps/critter-cannons/)
+- [dice-tycoon](https://byte-drifter.github.io/f4t-apps/dice-tycoon/)
+- [draw-guess](https://byte-drifter.github.io/f4t-apps/draw-guess/)
+- [heart-parade](https://byte-drifter.github.io/f4t-apps/heart-parade/)
+- [hook-havoc](https://byte-drifter.github.io/f4t-apps/hook-havoc/)
+- [minesweeper](https://byte-drifter.github.io/f4t-apps/minesweeper/)
+- [moonbase](https://byte-drifter.github.io/f4t-apps/moonbase/)
+- [o-an-quan](https://byte-drifter.github.io/f4t-apps/o-an-quan/)
+- [odd-one-out](https://byte-drifter.github.io/f4t-apps/odd-one-out/)
+- [pixel-blast](https://byte-drifter.github.io/f4t-apps/pixel-blast/)
+- [pixel-farm](https://byte-drifter.github.io/f4t-apps/pixel-farm/)
+- [pixel-fishing](https://byte-drifter.github.io/f4t-apps/pixel-fishing/)
+- [pixel-football](https://byte-drifter.github.io/f4t-apps/pixel-football/)
+- [pixel-link](https://byte-drifter.github.io/f4t-apps/pixel-link/)
+- [pixel-loto](https://byte-drifter.github.io/f4t-apps/pixel-loto/)
+- [pixel-poker](https://byte-drifter.github.io/f4t-apps/pixel-poker/)
+- [pixel-snake](https://byte-drifter.github.io/f4t-apps/pixel-snake/)
+- [pixel-turf](https://byte-drifter.github.io/f4t-apps/pixel-turf/)
+- [spot-diff](https://byte-drifter.github.io/f4t-apps/spot-diff/)
+- [tien-len](https://byte-drifter.github.io/f4t-apps/tien-len/)
+- [werewolf](https://byte-drifter.github.io/f4t-apps/werewolf/)
+- [xi-dach](https://byte-drifter.github.io/f4t-apps/xi-dach/)
