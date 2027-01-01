@@ -1,0 +1,50 @@
+*{box-sizing:border-box;margin:0;padding:0;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overflow:hidden;background:#101828;color:#fff;font-family:"JetBrains Mono",ui-monospace,Menlo,monospace}
+#cv{position:fixed;inset:0;width:100%;height:100%;touch-action:none}
+[hidden]{display:none!important}
+main{position:fixed;inset:0;overflow-y:auto;padding:14px;background:linear-gradient(#1b2a4a,#101828)}
+h1{font-size:clamp(28px,8vw,46px);text-align:center;color:#ffd23f;text-shadow:0 4px 0 #b4530a;margin:6px 0}
+h2{font-size:16px;margin:12px 0 8px;color:#9fd3ff}
+.wrap{max-width:720px;margin:auto}
+.top{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+button,select{font:inherit;color:#fff;background:#2f7de1;border:0;border-radius:12px;padding:10px 14px;box-shadow:0 4px 0 #1b4f96;cursor:pointer}
+button:active{transform:translateY(2px);box-shadow:0 2px 0 #1b4f96}
+button.green{background:#3aa655;box-shadow:0 4px 0 #23703a}
+button.gold{background:#e08a00;box-shadow:0 4px 0 #9a5b00}
+button:disabled{background:#4b5563;box-shadow:0 4px 0 #374151;cursor:default}
+.card{background:#ffffff14;border:2px solid #ffffff22;border-radius:14px;padding:10px;display:flex;flex-direction:column;gap:6px;font-size:12px}
+.card.on{border-color:#ffd23f}
+.card b{font-size:14px}
+.big{display:grid;gap:12px;max-width:320px;margin:18px auto}
+.big button{font-size:19px;padding:15px}
+.bar{position:fixed;top:0;left:0;right:0;display:flex;gap:10px;align-items:center;padding:10px;font-weight:700;text-shadow:0 2px 3px #000}
+.fuel{flex:1;height:14px;background:#0008;border-radius:8px;overflow:hidden}
+.fuel i{display:block;height:100%;background:#3aa655}
+.pedal{position:fixed;bottom:max(16px,env(safe-area-inset-bottom));width:36vw;max-width:170px;height:92px;font-weight:700;font-size:18px;opacity:.85;touch-action:none}
+#brake{left:14px;background:#c8362f;box-shadow:0 4px 0 #7f1d1d}
+#gas{right:14px;background:#3aa655;box-shadow:0 4px 0 #23703a}
+.pedal.down{filter:brightness(1.3);transform:translateY(3px)}
+#banner{position:fixed;top:22%;left:0;right:0;text-align:center;font-size:30px;font-weight:700;text-shadow:0 3px 6px #000;pointer-events:none}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#000d;padding:10px 16px;border-radius:10px;z-index:9;white-space:nowrap}
+iframe.profile{border:none;background:transparent;pointer-events:none;color-scheme:normal}
+iframe.avatar{width:32px;height:32px;flex:none}
+iframe.name{width:150px;height:22px}
+.driver{display:flex;align-items:center;gap:8px;margin-bottom:6px;font-size:13px}
+#racers{position:fixed;top:44px;left:8px;pointer-events:none}
+#racers .driver{border-left:5px solid;background:#0006;border-radius:6px;padding:2px 6px;margin-bottom:3px}
+#racers iframe.avatar{width:20px;height:20px}
+#racers iframe.name{width:100px;height:18px}
+/* decoration */
+main{background:radial-gradient(circle at 15% 12%,#ffffff14 0 2px,transparent 3px) 0 0/90px 90px,linear-gradient(#263b73,#1a1f3d 55%,#101426)}
+h1{letter-spacing:3px;text-shadow:0 3px 0 #b4530a,0 6px 0 #5c2a05,0 8px 16px #0009}
+.showcase{display:block;width:min(100%,360px);height:auto;margin:0 auto;border-radius:18px;background:linear-gradient(#8fd3ff,#e9f8ff);border:3px solid #ffd23f;box-shadow:0 6px 18px #0007}
+.card{background:linear-gradient(160deg,#ffffff22,#ffffff0a);box-shadow:0 4px 10px #0005}
+.card.on{box-shadow:0 0 14px #ffd23f88}
+button{font-weight:700;background-image:linear-gradient(#ffffff38,#ffffff00 55%)}
+.pedal{border-radius:22px;border:3px solid #ffffff66;letter-spacing:2px}
+.bar{background:linear-gradient(#000a,transparent)}
+.fuel{border:2px solid #fff8}
+.driver{background:#ffffff10;border-radius:10px;padding:4px 8px}
+@media (max-height:520px){.showcase{width:220px}main h1{font-size:28px;margin:2px 0}.big{gap:8px;margin:10px auto}.big button{padding:9px;font-size:16px}}
+.thumb{width:100%;height:auto;border-radius:10px;background:linear-gradient(#8fd3ff,#e9f8ff)}
